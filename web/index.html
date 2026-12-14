@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Bánh kem thiết kế theo yêu cầu tại Cà Mau từ 2019. Mỗi chiếc bánh, một câu chuyện ngọt ngào.">
+  <!-- NGOT_SHARE_META_V1 — ảnh và tên khi gửi link qua Zalo/Facebook/Messenger -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tiệm bánh Ngọt">
+  <meta property="og:title" content="Tiệm bánh Ngọt - Thương hiệu bánh kem thiết kế theo yêu cầu tại Cà Mau">
+  <meta property="og:description" content="Bánh kem thiết kế theo yêu cầu tại Cà Mau từ 2019. Mỗi chiếc bánh, một câu chuyện ngọt ngào.">
+  <meta property="og:url" content="https://tiembanhngot.vn/">
+  <meta property="og:image" content="https://tiembanhngot.vn/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tiệm bánh Ngọt - Thương hiệu bánh kem thiết kế theo yêu cầu tại Cà Mau">
+  <meta name="twitter:description" content="Bánh kem thiết kế theo yêu cầu tại Cà Mau từ 2019. Mỗi chiếc bánh, một câu chuyện ngọt ngào.">
+  <meta name="twitter:image" content="https://tiembanhngot.vn/og-image.jpg">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Tiệm bánh Ngọt">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <!-- NGOT_FAVICON_V4 — biểu tượng tab: logo đầy đủ, nền trong suốt -->
+  <link rel="icon" href="favicon.ico?v=4" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=4">
+  <meta name="theme-color" content="#4A2C24">
+
+  <link rel="canonical" href="https://tiembanhngot.vn/">
+  <!-- NGOT_SEO_V1 — thẻ tiệm bánh cho Google (địa chỉ, giờ mở, số điện thoại) -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Bakery","name":"Tiệm bánh Ngọt","alternateName":"NGỌT – Custom Cake",
+   "description":"Bánh kem thiết kế theo yêu cầu tại Cà Mau từ 2019: bánh cưới, bánh sinh nhật, mâm cúng đầy tháng, thôi nôi và bàn teabreak.",
+   "url":"https://tiembanhngot.vn/","image":"https://tiembanhngot.vn/og-image.jpg","logo":"https://tiembanhngot.vn/splash-logo.png",
+   "telephone":["+84911398999","+84915160170"],"sameAs":["https://www.facebook.com/101412001332312","https://www.tiktok.com/@tiembanhngotcamau"],"foundingDate":"2019",
+   "address":{"@type":"PostalAddress","streetAddress":"HG2-05 Vincom, phường An Xuyên","addressLocality":"Cà Mau","addressCountry":"VN"},
+   "geo":{"@type":"GeoCoordinates","latitude":9.1904125,"longitude":105.139078},
+   "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"19:00"}],
+   "servesCuisine":"Bánh kem","areaServed":"Cà Mau"}
+  </script>
+  <!-- NGOT_SPLASH_V3 — màn chờ y nguyên mục "Về thương hiệu" (trang Về NGỌT) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- text= chỉ tải đúng các ký tự màn chờ cần -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&amp;family=Pinyon+Script&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap&amp;text=%20%2C.0129%3AABCGHIKLMNOPRTUVabcdeghiklmnopqrstuvxy%C2%B7%C3%80%C3%A0%C3%A1%C3%A2%C3%A3%C3%A9%C3%AA%C3%AC%C3%AD%C3%B2%C3%B3%C3%B4%C3%B9%C3%BA%C3%BD%C4%83%C4%90%C4%91%C4%A9%C6%A0%C6%A1%C6%AF%C6%B0%E1%BA%A1%E1%BA%A3%E1%BA%A5%E1%BA%A7%E1%BA%A8%E1%BA%A9%E1%BA%AB%E1%BA%AD%E1%BA%AF%E1%BA%B1%E1%BA%B7%E1%BA%B9%E1%BA%BD%E1%BA%BF%E1%BB%80%E1%BB%81%E1%BB%83%E1%BB%86%E1%BB%87%E1%BB%89%E1%BB%8A%E1%BB%8B%E1%BB%8C%E1%BB%8D%E1%BB%8F%E1%BB%95%E1%BB%97%E1%BB%99%E1%BB%9B%E1%BB%9D%E1%BB%9E%E1%BB%9F%E1%BB%A3%E1%BB%A5%E1%BB%A6%E1%BB%A7%E1%BB%A9%E1%BB%AB%E1%BB%AD%E1%BB%AF%E2%80%93%E2%80%94">
+  <style>
+    html,body{margin:0;background:#FBF9F5}
+    #ngot-splash{position:fixed;inset:0;z-index:9999;overflow-y:auto;background:#FBF9F5;color:#5E4D44;font:400 15px/1.75 'Be Vietnam Pro',system-ui,sans-serif;transition:opacity .6s ease}
+    #ngot-splash.done{opacity:0;pointer-events:none}
+    #ngot-splash .bar{position:fixed;top:0;left:0;right:0;height:2px;background:#EFE5D7;overflow:hidden}
+    #ngot-splash .bar i{display:block;width:30%;height:100%;background:#A8834F;animation:nsSlide 1.5s ease-in-out infinite}
+    .ns-wrap{max-width:1080px;margin:0 auto;padding:56px 28px 64px;animation:nsFade .9s ease both}
+    .ns-top{display:grid;grid-template-columns:330px 1fr;gap:72px;align-items:start}
+    .ns-card{margin:0;background:#FFFEFB;padding:10px 10px 0;transform:rotate(-2deg);box-shadow:0 26px 50px -20px rgba(74,44,36,.32),0 2px 6px rgba(74,44,36,.07)}
+    .ns-card img{display:block;width:100%;height:auto;aspect-ratio:480/547;object-fit:cover;background:#2B211D}
+    .ns-cap{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:12px 4px 14px}
+    .ns-cap b{font:400 27px/1 'Pinyon Script',cursive;color:#A8834F}
+    .ns-cap b,.ns-cap small{white-space:nowrap}
+    .ns-cap small,.ns-eye,.ns-sign{font:600 11.5px/1 'Be Vietnam Pro',system-ui,sans-serif;letter-spacing:2.2px;color:#A8834F}
+    .ns-eye{margin:22px 0 18px}
+    .ns-title{font:600 44px/1.12 'Playfair Display',Georgia,serif;color:#3A2620;margin:0 0 30px}
+    .ns-title em{color:#A8834F;font-style:italic}
+    .ns-p{margin:0 0 16px}
+    .ns-dc{float:left;font:600 64px/.82 'Playfair Display',Georgia,serif;color:#A8834F;margin:8px 12px 0 0}
+    .ns-q{margin:22px 0 0;padding:2px 0 2px 20px;border-left:2px solid #C9A97A;font:italic 500 23px/1.4 'Playfair Display',Georgia,serif;color:#3A2620}
+    .ns-lead{display:flex;align-items:center;gap:26px;margin:64px 0 6px;font:italic 500 25px/1.3 'Playfair Display',Georgia,serif;color:#3A2620}
+    .ns-lead:after{content:"";flex:1;height:1px;background:#E6DCCD}
+    .ns-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+    .nr{padding:20px 28px 18px 0;border-bottom:1px solid #EDE5D9}
+    .nr:nth-child(3n+2),.nr:nth-child(3n){padding-left:26px;border-left:1px solid #EDE5D9}
+    .nr:nth-child(n+4){border-bottom:0}
+    .nr b{display:block;font:400 30px/1.2 'Pinyon Script',cursive;color:#A8834F;margin-bottom:6px}
+    .nr span{font-size:14px;line-height:1.65}
+    .ns-foot{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;margin-top:40px;padding-top:34px;border-top:1px solid #E6DCCD}
+    .ns-foot p{margin:0}
+    .ns-sig{text-align:right}
+    .ns-sig q{display:block;quotes:none;font:400 34px/1.15 'Pinyon Script',cursive;color:#A8834F;margin-bottom:8px}
+    @keyframes nsFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    @keyframes nsSlide{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
+    @media (prefers-reduced-motion:reduce){.ns-wrap,#ngot-splash .bar i{animation:none}}
+    @media (max-width:860px){.ns-wrap{padding:40px 22px 48px}.ns-top{grid-template-columns:1fr;gap:28px}.ns-card{width:min(280px,72vw);margin:0 auto}
+      .ns-title{font-size:32px}.ns-q{font-size:20px}.ns-lead{margin-top:44px;font-size:21px}
+      .ns-grid{grid-template-columns:1fr 1fr}.nr,.nr:nth-child(n){padding:16px 14px 14px 0;border-left:0;border-bottom:1px solid #EDE5D9}.nr:nth-child(2n){padding-left:16px;border-left:1px solid #EDE5D9}
+      .nr b{font-size:26px}.ns-cap b{font-size:22px}.ns-cap small{font-size:9.5px;letter-spacing:1.6px}.ns-foot{grid-template-columns:1fr;gap:18px}.ns-sig{text-align:left}}
+    /* NGOT_SPLASH_GO_V1 — nút vào trang chủ: chờ web sẵn sàng rồi mới bấm được */
+    .ns-wrap{padding-bottom:150px}
+    #ngot-splash:after{content:"";position:fixed;left:0;right:0;bottom:0;height:150px;z-index:1;pointer-events:none;background:linear-gradient(rgba(251,249,245,0),#FBF9F5 62%)}
+    .ns-go{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;gap:16px;padding:7px 7px 7px 30px;border:0;border-radius:999px;
+      background:#3A2620;color:#FBF6EE;font:600 12.5px/1 'Be Vietnam Pro',system-ui,sans-serif;letter-spacing:2.6px;white-space:nowrap;cursor:pointer;
+      box-shadow:0 0 0 6px rgba(251,249,245,.92),0 0 0 7px #D9C3A0,0 22px 44px -16px rgba(58,38,32,.55);transition:background .35s,color .35s,box-shadow .35s;animation:nsUp .8s .3s cubic-bezier(.2,.8,.2,1) both}
+    .ns-go .arr{position:relative;width:42px;height:42px;border-radius:50%;background:#A8834F;display:grid;place-items:center;transition:transform .35s,background .35s}
+    .ns-go .arr svg{width:18px;height:18px;transition:transform .35s}
+    .ns-go:not(:disabled):hover .arr svg,.ns-go:not(:disabled):focus-visible .arr svg{transform:translateX(3px)}
+    .ns-go:not(:disabled):hover{background:#4A2C24}
+    .ns-go:focus-visible{outline:none;box-shadow:0 0 0 6px rgba(251,249,245,.92),0 0 0 8px #A8834F,0 22px 44px -16px rgba(58,38,32,.55)}
+    .ns-go.ready .arr:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid #C9A97A;animation:nsRing 2s ease-out infinite}
+    .ns-go:disabled{background:#EFE6DA;color:#8A6D3B;cursor:progress}
+    .ns-go:disabled .arr{background:transparent;border:1.5px solid #D9C3A0;border-top-color:#A8834F;animation:nsSpin 1s linear infinite;width:39px;height:39px}
+    .ns-go:disabled .arr svg{opacity:0}
+    @keyframes nsUp{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+    @keyframes nsRing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.45)}}
+    @keyframes nsSpin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.ns-go,.ns-go .arr,.ns-go.ready .arr:after{animation:none}}
+    @media (max-width:860px){.ns-go{bottom:22px;padding-left:24px;gap:12px;letter-spacing:2.2px}}
+    .ngot-seo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  </style>
+  <title>Tiệm bánh Ngọt - Thương hiệu bánh kem thiết kế theo yêu cầu tại Cà Mau</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <div id="ngot-splash" role="status" aria-label="Đang tải Tiệm bánh Ngọt">
+    <div class="bar"><i></i></div>
+    <div class="ns-wrap">
+      <div class="ns-top">
+        <figure class="ns-card">
+          <img src="splash-photo.webp" alt="" width="480" height="547">
+          <figcaption class="ns-cap"><b>Một ngày ở Ngọt</b><small>CÀ MAU · 2019</small></figcaption>
+        </figure>
+        <div>
+          <p class="ns-eye">VỀ THƯƠNG HIỆU</p>
+          <h2 class="ns-title">Ngọt – <em>những đôi tay cùng kể một câu chuyện</em></h2>
+          <p class="ns-p"><span class="ns-dc">N</span>gọt bắt đầu từ năm 2019, ở một góc nhỏ của Cà Mau, với một ý nghĩ giản dị: mỗi chiếc bánh nên mang theo câu chuyện của người đặt nó.</p>
+          <p class="ns-p">Từ chiếc bánh cá khô bổi đầu tiên, một món quê được nặn bằng kem, Ngọt hiểu rằng khách không chỉ tìm một chiếc bánh đẹp. Khách tìm một cách để nói điều khó nói thành lời: lời chúc dành cho mẹ, lời hẹn với người thương, niềm vui ngày con tròn tuổi.</p>
+          <p class="ns-q">Mỗi chiếc bánh rời Ngọt là kết quả của nhiều đôi tay như thế: tỉ mỉ, lặng lẽ và thương nghề.</p>
+        </div>
+      </div>
+      <p class="ns-lead">Ở Ngọt, chiếc bánh không thuộc về riêng ai.</p>
+      <div class="ns-grid"><div class="nr"><b>Lắng nghe</b><span>Có người đứng ở quầy, lắng nghe khách kể, ghi lại từng màu, từng chữ.</span></div><div class="nr"><b>Nhóm lò</b><span>Có người thức sớm nhóm lò, nướng những lớp bánh đầu ngày.</span></div><div class="nr"><b>Chà láng</b><span>Có người đánh kem, chà láng, kiên nhẫn đến khi mặt bánh mịn như lụa.</span></div><div class="nr"><b>Nặn hoa</b><span>Có người nặn từng cánh hoa, từng nhân vật nhỏ xíu.</span></div><div class="nr"><b>Thắt nơ</b><span>Có người cẩn thận đặt bánh vào hộp, thắt nơ, gửi đi.</span></div><div class="nr"><b>Phía sau</b><span>Và có những người lặng lẽ phía sau, để mọi việc luôn được chu toàn.</span></div></div>
+      <div class="ns-foot">
+        <p>Bảy năm qua, Ngọt được kể lại qua hàng nghìn chiếc bánh mỗi năm. Điều Ngọt giữ gìn nhất vẫn là khoảnh khắc khách mở hộp và mỉm cười.</p>
+        <p>Nay, Ngọt mở thêm một ô cửa, tiembanhngot.vn, để khách ghé xem những câu chuyện đã được kể, và kể cho Ngọt nghe câu chuyện tiếp theo.</p>
+        <div class="ns-sig"><q>Mỗi chiếc bánh, một câu chuyện ngọt ngào.</q><span class="ns-sign">— NGỌT, CÀ MAU</span></div>
+      </div>
+    </div>
+    <button class="ns-go" type="button" disabled aria-live="polite"><span class="lbl">ĐANG CHUẨN BỊ</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#FBF6EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+  <!-- NGOT_SEO_V1 — nội dung chữ cho Google đọc (Flutter vẽ chữ lên khung hình nên Google không đọc được) -->
+  <main class="ngot-seo">
+    <h1>Tiệm bánh Ngọt – Bánh kem thiết kế theo yêu cầu tại Cà Mau</h1>
+    <p>Mỗi chiếc bánh, một câu chuyện ngọt ngào. Từ năm 2019, Ngọt lắng nghe câu chuyện của khách và kể lại bằng kem, hoa và màu sắc. Mỗi chiếc bánh được nặn, vẽ và hoàn thiện thủ công, làm tươi trong ngày từ nguyên liệu chọn lọc.</p>
+    <h2>Bánh kem thiết kế</h2>
+    <p>Bánh cưới, bánh sinh nhật, bánh kỷ niệm và bánh kem theo mẫu riêng của khách tại Cà Mau.</p>
+    <h2>Mâm cúng và bàn teabreak</h2>
+    <p>Trọn gói bánh kem, mâm cúng đầy tháng, thôi nôi và bàn teabreak cho tiệc sinh nhật, sự kiện theo cùng một concept.</p>
+    <h2>Báo chí nói về Ngọt</h2>
+    <p>Thanh Niên, VietnamNet, Dân Việt và Báo Cà Mau từng viết về nghệ thuật điêu khắc bánh kem của Ngọt.</p>
+    <h2>Liên hệ</h2>
+    <p>Địa chỉ: HG2-05 Vincom, phường An Xuyên, Cà Mau. Giờ mở cửa: 08:00 – 19:00 mỗi ngày. Hotline: <a href="tel:0911398999">0911 398 999</a> – <a href="tel:0915160170">0915 160 170</a>.</p>
+  </main>
+  <script>
+    // Màn chờ ở lại tới khi khách bấm "Vào trang chủ"; nút chỉ bấm được khi web đã vẽ xong (dự phòng 20 giây).
+    (function(){var seen=false;try{seen=localStorage.getItem('ngot-seen')==='1'}catch(e){}
+    var s=document.getElementById('ngot-splash'),b=s&&s.querySelector('.ns-go'),ok=false;
+    function ready(){document.documentElement.lang='vi';if(ok||!b)return;ok=true;b.disabled=false;b.classList.add('ready');b.querySelector('.lbl').textContent='VÀO TRANG CHỦ';b.setAttribute('aria-label','Vào trang chủ Tiệm bánh Ngọt');if(seen)hide();}
+    function hide(){if(!ok||!s)return;try{localStorage.setItem('ngot-seen','1')}catch(e){}document.documentElement.lang='vi';s.classList.add('done');setTimeout(function(){s&&s.remove();s=null;},600);}
+    if(b)b.addEventListener('click',hide);
+    document.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key==='Escape')hide();});
+    window.addEventListener('ngot-ready',ready);window.addEventListener('flutter-first-frame',ready);setTimeout(ready,20000);})();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
